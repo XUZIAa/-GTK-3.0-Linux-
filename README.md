@@ -15,13 +15,11 @@
 
 ---
 
-## 📸 项目截图
 
-> 注：可以在这里添加软件运行截图
 
-## ✨ 功能特性
+##  功能特性
 
-### 🎮 核心功能
+###  核心功能
 - **打字游戏模式**：字条从右向左移动，玩家需要快速输入匹配的单词
 - **三种难度等级**：简单、中等、困难，适合不同水平的用户
 - **实时统计**：显示 WPM（每分钟单词数）、准确率、得分和生命值
@@ -32,18 +30,18 @@
 - **自动解锁**：根据游戏表现自动检测并解锁成就
 - **成就追踪**：查看已解锁和未解锁的成就列表
 
-### 📊 数据管理
+###  数据管理
 - **成绩排行榜**：保存历史最佳成绩，显示前 10 名
 - **数据持久化**：成绩和成就数据自动保存到本地文件
 - **用户系统**：支持多用户，记录每个用户的成绩
 
-### 🎨 界面设计
+###  界面设计
 - **现代化 UI**：基于 GTK+ 3.0 的美观界面
 - **主题切换**：支持亮色和暗色两种主题
 - **中文支持**：完美支持中文显示和输入
 - **流畅动画**：60 FPS 的流畅游戏体验
 
-## 🚀 快速开始
+##  快速开始
 
 ### 系统要求
 
@@ -94,7 +92,7 @@ chmod +x run.sh
 ./run.sh
 ```
 
-## 📖 使用说明
+##  使用说明
 
 ### 开始游戏
 
@@ -132,29 +130,6 @@ chmod +x run.sh
 - **Esc**：暂停/继续游戏
 - **Enter**：提交输入的单词
 
-## 🏗️ 项目结构
-
-```
-linux-typing-practice/
-├── src/                    # 源代码目录
-│   ├── main_gtk.c         # 主程序入口
-│   ├── game.c/h           # 游戏逻辑
-│   ├── ui_gtk.c/h         # GTK+ 界面
-│   ├── database.c/h       # 数据管理
-│   ├── achievements.c/h   # 成就系统
-│   └── words.c            # 词库管理
-├── data/                   # 数据文件目录
-│   └── words.txt          # 词库文件（可选）
-├── CMakeLists.txt         # CMake 配置文件
-├── run.sh                 # 快速运行脚本
-├── README.md              # 项目说明文档
-└── .gitignore             # Git 忽略文件
-
-运行时生成：
-├── build/                 # 编译输出目录
-├── scores.txt             # 成绩记录
-└── achievements.txt       # 成就数据
-```
 
 ## 🛠️ 开发文档
 
@@ -190,64 +165,6 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 ```
 
-## 🤝 贡献指南
 
-欢迎贡献代码、报告问题或提出建议！
-
-### 如何贡献
-
-1. Fork 本仓库
-2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 开启 Pull Request
-
-### 代码规范
-
-- 遵循 C99 标准
-- 使用 4 空格缩进
-- 函数和变量命名使用小写字母和下划线
-- 添加必要的注释
-
-## 📝 待办事项
-
-- [ ] 添加音效系统
-- [ ] 支持自定义词库导入
-- [ ] 实现在线排行榜
-- [ ] 添加更多游戏模式
-- [ ] 支持多语言界面
-- [ ] 添加键盘热力图统计
-- [ ] 实现练习历史曲线图
-
-## 📄 许可证
-
-本项目采用 MIT 许可证。详见 [LICENSE](LICENSE) 文件。
-
-## 👨‍💻 作者
-
-- **开发者**：[你的名字]
-- **邮箱**：your.email@example.com
-- **GitHub**：[@你的用户名](https://github.com/你的用户名)
-
-## 🙏 致谢
-
-- [GTK+ Project](https://www.gtk.org/) - 提供优秀的图形界面库
-- [Cairo Graphics](https://www.cairographics.org/) - 强大的 2D 绘图库
-- [GNOME Project](https://www.gnome.org/) - Pango 文字渲染引擎
-
-## 📞 联系方式
-
-如有问题或建议，欢迎通过以下方式联系：
-
-- 提交 [Issue](https://github.com/你的用户名/linux-typing-practice/issues)
-- 发送邮件至：your.email@example.com
-
----
-
-<div align="center">
-
-**如果这个项目对你有帮助，请给个 ⭐️ Star 支持一下！**
-
-Made with ❤️ by [你的名字]
 
 </div>
