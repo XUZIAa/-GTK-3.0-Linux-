@@ -1,0 +1,41 @@
+# 编译生成的文件
+build/
+*.o
+*.so
+*.a
+typing_practice_gui
+typing_practice
+
+# CMake生成的文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# 数据文件（运行时生成）
+scores.txt
+achievements.txt
+*.db
+
+# 编辑器和IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 压缩包
+*.rar
+*.zip
+*.tar.gz
+
+# 临时文件
+*.tmp
+*.log
+
+# 文档临时文件
+*.md~
+项目说明文档.md
+GUI版本代码说明.md
+GUI版本设计方案.md

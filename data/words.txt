@@ -1,0 +1,135 @@
+# Linux 打字练习词库
+# 每行一个单词或短语
+
+# Linux 基础命令
+ls
+cd
+pwd
+mkdir
+rmdir
+touch
+rm
+cp
+mv
+cat
+less
+more
+head
+tail
+grep
+find
+locate
+which
+whereis
+
+# 系统管理
+sudo
+apt
+yum
+dnf
+pacman
+systemctl
+service
+ps
+top
+htop
+kill
+killall
+reboot
+shutdown
+uname
+hostname
+uptime
+
+# 文件操作
+chmod
+chown
+chgrp
+tar
+gzip
+gunzip
+zip
+unzip
+bzip2
+xz
+
+# 网络命令
+ping
+ifconfig
+ip
+netstat
+ss
+curl
+wget
+ssh
+scp
+rsync
+ftp
+telnet
+
+# 文本处理
+sed
+awk
+cut
+sort
+uniq
+wc
+diff
+patch
+tr
+
+# 编程相关
+gcc
+g++
+make
+cmake
+git
+python
+java
+node
+npm
+pip
+cargo
+rustc
+
+# 编辑器
+vim
+vi
+emacs
+nano
+gedit
+
+# 进程管理
+fork
+exec
+wait
+signal
+thread
+mutex
+semaphore
+
+# 文件系统
+ext4
+xfs
+btrfs
+ntfs
+fat32
+mount
+umount
+fdisk
+mkfs
+fsck
+
+# 其他常用
+echo
+printf
+date
+time
+sleep
+alias
+export
+source
+history
+man
+info
+help

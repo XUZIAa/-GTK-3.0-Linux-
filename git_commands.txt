@@ -1,0 +1,93 @@
+# Git 上传步骤说明
+
+## 方法一：使用命令行（推荐）
+
+# 1. 进入项目目录
+cd "c:/Users/Administrator/Desktop/11,17 linux打字"
+
+# 2. 初始化 Git 仓库（如果还没初始化）
+git init
+
+# 3. 添加远程仓库（替换为你的仓库地址）
+git remote add origin https://github.com/你的用户名/仓库名.git
+
+# 4. 添加所有文件到暂存区
+git add .
+
+# 5. 查看将要提交的文件（可选）
+git status
+
+# 6. 提交更改
+git commit -m "Initial commit: Linux Typing Practice Software"
+
+# 7. 推送到远程仓库
+git push -u origin main
+
+# 如果远程分支是 master，使用：
+# git push -u origin master
+
+## 方法二：如果远程仓库已有内容
+
+# 1. 克隆远程仓库
+git clone https://github.com/你的用户名/仓库名.git temp_repo
+
+# 2. 复制项目文件到克隆的仓库
+# 手动复制所有文件到 temp_repo 目录
+
+# 3. 进入仓库目录
+cd temp_repo
+
+# 4. 添加并提交
+git add .
+git commit -m "Add Linux Typing Practice Software"
+
+# 5. 推送
+git push origin main
+
+## 常用 Git 命令
+
+# 查看状态
+git status
+
+# 查看提交历史
+git log --oneline
+
+# 添加特定文件
+git add 文件名
+
+# 撤销未提交的更改
+git checkout -- 文件名
+
+# 创建新分支
+git checkout -b 分支名
+
+# 切换分支
+git checkout 分支名
+
+# 合并分支
+git merge 分支名
+
+# 拉取远程更新
+git pull origin main
+
+## 注意事项
+
+1. 确保 .gitignore 文件已创建，避免上传不必要的文件
+2. 不要上传编译生成的文件（build/、*.o 等）
+3. 不要上传个人数据文件（scores.txt、achievements.txt）
+4. 记得替换 README.md 中的占位符（你的名字、邮箱、仓库地址等）
+5. 如果仓库使用 SSH，地址格式为：git@github.com:用户名/仓库名.git
+
+## 首次使用 Git 需要配置
+
+git config --global user.name "你的名字"
+git config --global user.email "your.email@example.com"
+
+## 如果推送时需要输入密码
+
+# 可以使用 Personal Access Token（推荐）
+# 在 GitHub Settings -> Developer settings -> Personal access tokens 生成
+
+# 或者配置 SSH 密钥
+ssh-keygen -t rsa -b 4096 -C "your.email@example.com"
+# 然后将 ~/.ssh/id_rsa.pub 的内容添加到 GitHub SSH keys

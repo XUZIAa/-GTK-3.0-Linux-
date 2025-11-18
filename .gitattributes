@@ -1,0 +1,27 @@
+# 自动检测文本文件并标准化换行符
+* text=auto
+
+# Shell 脚本始终使用 LF
+*.sh text eol=lf
+
+# C 源代码文件
+*.c text eol=lf
+*.h text eol=lf
+
+# Markdown 文档
+*.md text eol=lf
+
+# CMake 文件
+CMakeLists.txt text eol=lf
+*.cmake text eol=lf
+
+# 文本数据文件
+*.txt text eol=lf
+
+# 二进制文件
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.db binary
